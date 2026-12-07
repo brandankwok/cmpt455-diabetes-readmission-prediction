@@ -1,4 +1,8 @@
 notebooks/processed/
 processed/
+notebooks/figures/
+figures/
+notebooks/data/
+*.zip
 .ipynb_checkpoints/
 __pycache__/
